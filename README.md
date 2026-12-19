@@ -14,11 +14,11 @@ x install hledger
 
 ## Code insight
 
-Total: **71,514** lines of code across **269** files in the top 5 languages.
+Total: **71,579** lines of code across **269** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 47,460 | 21,661 | 7,158 | 197 |
+| Haskell | 47,525 | 21,684 | 7,164 | 197 |
 | Css | 7,531 | 302 | 109 | 6 |
 | Bash | 2,965 | 488 | 305 | 28 |
 | JavaScript | 2,812 | 652 | 290 | 15 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.0` (2026-12-02)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 4,864 · **Forks**: 437 · **Open issues**: 1,747 · **Contributors**: 186
+- **Stars**: 4,864 · **Forks**: 437 · **Open issues**: 1,748 · **Contributors**: 186
 
 ## Totals (cumulative)
 
-- **Releases**: 65 · **Merged PRs**: 842 · **Open PRs**: 1 · **Closed issues**: 1471 · **Open issues**: 276 · **Commits**: 17306
+- **Releases**: 65 · **Merged PRs**: 842 · **Open PRs**: 2 · **Closed issues**: 1472 · **Open issues**: 276 · **Commits**: 17307
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 9 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-23 | 14 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-28 | 28 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-19 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-22 | 9 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-24 | 14 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-29 | 28 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for hledger lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:53:20Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:08:02Z._
