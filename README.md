@@ -14,11 +14,11 @@ x install hledger
 
 ## Code insight
 
-Total: **72,015** lines of code across **270** files in the top 5 languages.
+Total: **72,363** lines of code across **270** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 47,960 | 21,776 | 7,196 | 198 |
+| Haskell | 48,308 | 21,887 | 7,236 | 198 |
 | Css | 7,531 | 302 | 109 | 6 |
 | Bash | 2,965 | 488 | 305 | 28 |
 | JavaScript | 2,812 | 652 | 290 | 15 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,866 · **Forks**: 437 · **Open issues**: 1,749 · **Contributors**: 186
+- **Stars**: 4,868 · **Forks**: 437 · **Open issues**: 1,749 · **Contributors**: 187
 
 ## Totals (cumulative)
 
-- **Releases**: 65 · **Merged PRs**: 843 · **Open PRs**: 3 · **Closed issues**: 1472 · **Open issues**: 277 · **Commits**: 17319
+- **Releases**: 65 · **Merged PRs**: 845 · **Open PRs**: 3 · **Closed issues**: 1474 · **Open issues**: 275 · **Commits**: 17327
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-23 | 9 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-25 | 14 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-30 | 28 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-21 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-22 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-24 | 9 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-26 | 14 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-31 | 28 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for hledger lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:39:46Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:17:22Z._
