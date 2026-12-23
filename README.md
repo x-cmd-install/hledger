@@ -14,7 +14,7 @@ x install hledger
 
 ## Code insight
 
-Total: **72,505** lines of code across **270** files in the top 5 languages.
+Total: **72,615** lines of code across **270** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.0` (2026-12-02)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 4,872 · **Forks**: 437 · **Open issues**: 1,749 · **Contributors**: 186
+- **Stars**: 4,873 · **Forks**: 437 · **Open issues**: 1,749 · **Contributors**: 187
 
 ## Totals (cumulative)
 
-- **Releases**: 65 · **Merged PRs**: 846 · **Open PRs**: 2 · **Closed issues**: 1474 · **Open issues**: 275 · **Commits**: 17329
+- **Releases**: 65 · **Merged PRs**: 848 · **Open PRs**: 0 · **Closed issues**: 1474 · **Open issues**: 275 · **Commits**: 17332
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 8 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 14 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-01 | 28 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-23 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 14 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-02 | 28 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -74,6 +74,25 @@ Lowest-scoring checks:
 | [hledger-mac-x64.tar.gz](https://github.com/simonmichael/hledger/releases/download/2.0/hledger-mac-x64.tar.gz) | 23.4 MiB | `native/unknown` |
 | [hledger-windows-x64.zip](https://github.com/simonmichael/hledger/releases/download/2.0/hledger-windows-x64.zip) | 56.3 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **154** distros on [repology.org](https://repology.org/project/hledger). **14** are ✅ on the latest upstream release, **131** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.52.1` | 🪦 legacy |
+| Debian 14 | `1.52.1` | ⚠️ outdated |
+| Debian 13 | `1.32.3` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.50.3` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.30.1` | ⚠️ outdated |
+| Arch | `1.52.4` | ⚠️ outdated |
+| Homebrew | `2.0` | ✅ latest |
+| Fedora rawhide | `1.43.2` | ⚠️ outdated |
+| Nix unstable | `1.52.4` | ⚠️ outdated |
+| Void | `1.52.4` | ⚠️ outdated |
+| Alpine edge | `1.52.4` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for hledger lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `hledger` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +102,4 @@ Install metadata for hledger lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:48:11Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:35:22Z._
