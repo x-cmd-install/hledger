@@ -14,15 +14,15 @@ x install hledger
 
 ## Code insight
 
-Total: **72,959** lines of code across **271** files in the top 5 languages.
+Total: **73,015** lines of code across **271** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 48,739 | 21,995 | 7,297 | 198 |
+| Haskell | 48,761 | 22,000 | 7,299 | 198 |
 | Css | 7,531 | 302 | 109 | 6 |
-| Bash | 3,016 | 521 | 320 | 29 |
+| Bash | 3,042 | 539 | 325 | 29 |
 | JavaScript | 2,812 | 652 | 290 | 15 |
-| Python | 2,392 | 180 | 343 | 23 |
+| Python | 2,400 | 182 | 344 | 23 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.0.2` (2026-12-24)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-26
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 4,880 · **Forks**: 437 · **Open issues**: 1,749 · **Contributors**: 187
+- **Stars**: 4,882 · **Forks**: 437 · **Open issues**: 1,749 · **Contributors**: 187
 
 ## Totals (cumulative)
 
-- **Releases**: 67 · **Merged PRs**: 848 · **Open PRs**: 0 · **Closed issues**: 1474 · **Open issues**: 275 · **Commits**: 17387
+- **Releases**: 67 · **Merged PRs**: 848 · **Open PRs**: 0 · **Closed issues**: 1476 · **Open issues**: 273 · **Commits**: 17393
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-27 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-29 | 10 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-31 | 16 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-05 | 30 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-27 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-28 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-30 | 10 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-01 | 16 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-06 | 30 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for hledger lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:41:05Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:31:29Z._
