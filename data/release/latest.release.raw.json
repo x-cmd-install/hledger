@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 56513161,
       "digest": "sha256:86760358210eee46e083fcd195d55ddbeea050cc3a351da84f27fa2b1abedb30",
-      "download_count": 118,
+      "download_count": 437,
       "created_at": "2026-12-24T17:04:45Z",
       "updated_at": "2026-12-24T17:04:48Z",
       "browser_download_url": "https://github.com/hledgerorg/hledger/releases/download/2.0.2/hledger-linux-x64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 70801921,
       "digest": "sha256:895b6ee9a34e09b5c5548625b43c86577686e4e3112c83a7684b890c53524913",
-      "download_count": 31,
+      "download_count": 60,
       "created_at": "2026-12-24T17:04:45Z",
       "updated_at": "2026-12-24T17:05:03Z",
       "browser_download_url": "https://github.com/hledgerorg/hledger/releases/download/2.0.2/hledger-mac-arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 24873837,
       "digest": "sha256:eff4749765d6fa15daf7a3cfb3d35415a3f822db48572f55423c1b03982f0b54",
-      "download_count": 13,
+      "download_count": 15,
       "created_at": "2026-12-24T17:04:45Z",
       "updated_at": "2026-12-24T17:05:02Z",
       "browser_download_url": "https://github.com/hledgerorg/hledger/releases/download/2.0.2/hledger-mac-x64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 48929678,
       "digest": "sha256:7bfe7a672c0706fea91f92d6ed6978e9abb45c4c3334a3de7a8e46403e42fbf1",
-      "download_count": 253,
+      "download_count": 348,
       "created_at": "2026-12-24T17:04:45Z",
       "updated_at": "2026-12-24T17:04:47Z",
       "browser_download_url": "https://github.com/hledgerorg/hledger/releases/download/2.0.2/hledger-windows-x64.zip"
