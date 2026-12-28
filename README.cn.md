@@ -14,13 +14,13 @@ x install hledger
 
 ## 代码洞察
 
-合计: **73,015** 行代码（覆盖前 5 种语言、共 **271** 个文件）。
+合计: **73,163** 行代码（覆盖前 5 种语言、共 **271** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Haskell | 48,761 | 22,000 | 7,299 | 198 |
+| Haskell | 48,851 | 22,031 | 7,309 | 198 |
 | Css | 7,531 | 302 | 109 | 6 |
-| Bash | 3,042 | 539 | 325 | 29 |
+| Bash | 3,108 | 554 | 329 | 29 |
 | JavaScript | 2,812 | 652 | 290 | 15 |
 | Python | 2,400 | 182 | 344 | 23 |
 
@@ -42,37 +42,37 @@ x install hledger
 
 ## 发布
 
-- **最新版本**: `2.0.2` (2026-12-24)
-- **最近提交**: 2026-12-26
+- **最新版本**: `1.52.5` (2026-12-28)
+- **最近提交**: 2026-12-28
 - **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 4,882 · **Fork**: 437 · **开放 issue**: 1,749 · **贡献者**: 187
+- **Star**: 4,883 · **Fork**: 436 · **开放 issue**: 1,749 · **贡献者**: 187
 
 ## 累计统计
 
-- **发布数**: 67 · **已合并 PR**: 848 · **开放 PR**: 0 · **已关闭 issue**: 1476 · **开放 issue**: 273 · **提交数**: 17393
+- **发布数**: 69 · **已合并 PR**: 848 · **开放 PR**: 0 · **已关闭 issue**: 1476 · **开放 issue**: 273 · **提交数**: 17410
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-28 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-30 | 10 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-01 | 16 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-06 | 30 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-28 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-29 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-29 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-01 | 12 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-02 | 18 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-07 | 32 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [hledger-linux-x64.tar.gz](https://github.com/simonmichael/hledger/releases/download/2.0.2/hledger-linux-x64.tar.gz) | 53.9 MiB | `native/unknown` |
-| [hledger-mac-arm64.tar.gz](https://github.com/simonmichael/hledger/releases/download/2.0.2/hledger-mac-arm64.tar.gz) | 67.5 MiB | `native/linux/arm64` |
-| [hledger-mac-x64.tar.gz](https://github.com/simonmichael/hledger/releases/download/2.0.2/hledger-mac-x64.tar.gz) | 23.7 MiB | `native/unknown` |
-| [hledger-windows-x64.zip](https://github.com/simonmichael/hledger/releases/download/2.0.2/hledger-windows-x64.zip) | 46.7 MiB | `native/win/x64` |
+| [hledger-linux-x64.tar.gz](https://github.com/simonmichael/hledger/releases/download/2.0.3/hledger-linux-x64.tar.gz) | 53.9 MiB | `native/unknown` |
+| [hledger-mac-arm64.tar.gz](https://github.com/simonmichael/hledger/releases/download/2.0.3/hledger-mac-arm64.tar.gz) | 67.5 MiB | `native/linux/arm64` |
+| [hledger-mac-x64.tar.gz](https://github.com/simonmichael/hledger/releases/download/2.0.3/hledger-mac-x64.tar.gz) | 23.7 MiB | `native/unknown` |
+| [hledger-windows-x64.zip](https://github.com/simonmichael/hledger/releases/download/2.0.3/hledger-windows-x64.zip) | 46.7 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -83,4 +83,4 @@ hledger 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:31:31Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:29:05Z._

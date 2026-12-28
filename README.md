@@ -14,13 +14,13 @@ x install hledger
 
 ## Code insight
 
-Total: **73,015** lines of code across **271** files in the top 5 languages.
+Total: **73,163** lines of code across **271** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 48,761 | 22,000 | 7,299 | 198 |
+| Haskell | 48,851 | 22,031 | 7,309 | 198 |
 | Css | 7,531 | 302 | 109 | 6 |
-| Bash | 3,042 | 539 | 325 | 29 |
+| Bash | 3,108 | 554 | 329 | 29 |
 | JavaScript | 2,812 | 652 | 290 | 15 |
 | Python | 2,400 | 182 | 344 | 23 |
 
@@ -42,37 +42,37 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `2.0.2` (2026-12-24)
-- **Last commit**: 2026-12-26
+- **Latest**: `1.52.5` (2026-12-28)
+- **Last commit**: 2026-12-28
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 4,882 · **Forks**: 437 · **Open issues**: 1,749 · **Contributors**: 187
+- **Stars**: 4,883 · **Forks**: 436 · **Open issues**: 1,749 · **Contributors**: 187
 
 ## Totals (cumulative)
 
-- **Releases**: 67 · **Merged PRs**: 848 · **Open PRs**: 0 · **Closed issues**: 1476 · **Open issues**: 273 · **Commits**: 17393
+- **Releases**: 69 · **Merged PRs**: 848 · **Open PRs**: 0 · **Closed issues**: 1476 · **Open issues**: 273 · **Commits**: 17410
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-28 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-30 | 10 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-01 | 16 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-06 | 30 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-28 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-29 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-29 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-01 | 12 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-02 | 18 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-07 | 32 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [hledger-linux-x64.tar.gz](https://github.com/simonmichael/hledger/releases/download/2.0.2/hledger-linux-x64.tar.gz) | 53.9 MiB | `native/unknown` |
-| [hledger-mac-arm64.tar.gz](https://github.com/simonmichael/hledger/releases/download/2.0.2/hledger-mac-arm64.tar.gz) | 67.5 MiB | `native/linux/arm64` |
-| [hledger-mac-x64.tar.gz](https://github.com/simonmichael/hledger/releases/download/2.0.2/hledger-mac-x64.tar.gz) | 23.7 MiB | `native/unknown` |
-| [hledger-windows-x64.zip](https://github.com/simonmichael/hledger/releases/download/2.0.2/hledger-windows-x64.zip) | 46.7 MiB | `native/win/x64` |
+| [hledger-linux-x64.tar.gz](https://github.com/simonmichael/hledger/releases/download/2.0.3/hledger-linux-x64.tar.gz) | 53.9 MiB | `native/unknown` |
+| [hledger-mac-arm64.tar.gz](https://github.com/simonmichael/hledger/releases/download/2.0.3/hledger-mac-arm64.tar.gz) | 67.5 MiB | `native/linux/arm64` |
+| [hledger-mac-x64.tar.gz](https://github.com/simonmichael/hledger/releases/download/2.0.3/hledger-mac-x64.tar.gz) | 23.7 MiB | `native/unknown` |
+| [hledger-windows-x64.zip](https://github.com/simonmichael/hledger/releases/download/2.0.3/hledger-windows-x64.zip) | 46.7 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -83,4 +83,4 @@ Install metadata for hledger lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:31:29Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:29:03Z._
