@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,883 · **Forks**: 436 · **Open issues**: 1,751 · **Contributors**: 187
+- **Stars**: 4,883 · **Forks**: 436 · **Open issues**: 1,753 · **Contributors**: 187
 
 ## Totals (cumulative)
 
-- **Releases**: 69 · **Merged PRs**: 848 · **Open PRs**: 0 · **Closed issues**: 1478 · **Open issues**: 273 · **Commits**: 17423
+- **Releases**: 69 · **Merged PRs**: 848 · **Open PRs**: 0 · **Closed issues**: 1478 · **Open issues**: 275 · **Commits**: 17423
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 12 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 18 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-08 | 32 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-30 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 12 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 18 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-09 | 32 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for hledger lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:11:54Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:17:03Z._
