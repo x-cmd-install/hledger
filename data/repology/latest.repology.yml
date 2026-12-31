@@ -1,3 +1,45 @@
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: haskell-hledger
+  binnames:
+    - hledger
+    - libghc-hledger-dev
+    - libghc-hledger-doc
+    - libghc-hledger-prof
+  visiblename: haskell-hledger
+  version: 1.18.1
+  origversion: 1.18.1-1
+  status: outdated
+  maintainers:
+    - pkg-haskell-maintainers@lists.alioth.debian.org
+    - clint@debian.org
+  categories:
+    - utils
+- repo: pkgsrc_current
+  srcname: finance/hledger
+  binname: hledger
+  visiblename: finance/hledger
+  version: "1.41"
+  origversion: 1.41nb4
+  status: outdated
+  summary: Command-line interface for the hledger accounting system
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - finance
+- repo: alpine_3_18
+  subrepo: community
+  srcname: hledger
+  binname: hledger-web
+  visiblename: hledger-web
+  version: 1.29.2
+  origversion: 1.29.2-r0
+  status: outdated
+  summary: Web interface for the hledger accounting system
+  maintainers:
+    - contact@dhruvin.dev
+  licenses:
+    - GPL-3.0-only
 - repo: alpine_3_18
   subrepo: community
   srcname: hledger
@@ -59,19 +101,6 @@
   origversion: 1.29.2-r0
   status: outdated
   summary: Curses-style terminal interface for the hledger accounting system (documentation)
-  maintainers:
-    - contact@dhruvin.dev
-  licenses:
-    - GPL-3.0-only
-- repo: alpine_3_18
-  subrepo: community
-  srcname: hledger
-  binname: hledger-web
-  visiblename: hledger-web
-  version: 1.29.2
-  origversion: 1.29.2-r0
-  status: outdated
-  summary: Web interface for the hledger accounting system
   maintainers:
     - contact@dhruvin.dev
   licenses:
@@ -674,6 +703,23 @@
     - badfunkstripe@gmail.com
   licenses:
     - GPL-3.0-only
+- repo: fedora_43
+  subrepo: release
+  srcname: hledger
+  binnames:
+    - hledger
+    - ghc-hledger
+    - ghc-hledger-devel
+    - ghc-hledger-prof
+  visiblename: hledger
+  version: "1.40"
+  origversion: 1.40-16.fc43
+  status: outdated
+  summary: Command-line interface for the hledger accounting system
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Unspecified
 - repo: alpine_3_24
   subrepo: community
   srcname: hledger
@@ -939,8 +985,8 @@
   srcname: hledger
   binname: hledger
   visiblename: hledger
-  version: 1.52.4
-  origversion: 1.52.4-108
+  version: 1.52.5
+  origversion: 1.52.5-2
   status: outdated
   summary: Command-line interface for the hledger accounting system
   licenses:
@@ -949,8 +995,8 @@
   srcname: hledger-bin
   binname: hledger-bin
   visiblename: hledger-bin
-  version: "2.0"
-  origversion: 2.0-1
+  version: 2.0.2
+  origversion: 2.0.2-1
   status: outdated
   summary: Command-line interface for the hledger accounting system
   maintainers:
@@ -961,8 +1007,8 @@
   srcname: hledger-bin
   binname: hledger-ui-bin
   visiblename: hledger-ui-bin
-  version: "2.0"
-  origversion: 2.0-1
+  version: 2.0.2
+  origversion: 2.0.2-1
   status: outdated
   summary: Curses-style terminal interface for the hledger accounting system
   maintainers:
@@ -973,8 +1019,8 @@
   srcname: hledger-bin
   binname: hledger-web-bin
   visiblename: hledger-web-bin
-  version: "2.0"
-  origversion: 2.0-1
+  version: 2.0.2
+  origversion: 2.0.2-1
   status: outdated
   summary: Web-based user interface for the hledger accounting system
   maintainers:
@@ -996,7 +1042,7 @@
 - repo: chocolatey
   binname: hledger
   visiblename: hledger
-  version: 2.0.0
+  version: 2.0.2
   origversion: null
   status: outdated
   summary: hledger is cross-platform accounting software for both power users and folks new to accounting. It's good for tracking money, time, investments, cryptocurrencies, inventory and more.
@@ -1189,23 +1235,23 @@
     - GPL-3.0-or-later
   categories:
     - Unspecified
-- repo: fedora_43
-  subrepo: release
-  srcname: hledger
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: haskell-hledger
   binnames:
     - hledger
-    - ghc-hledger
-    - ghc-hledger-devel
-    - ghc-hledger-prof
-  visiblename: hledger
-  version: "1.40"
-  origversion: 1.40-16.fc43
+    - libghc-hledger-dev
+    - libghc-hledger-prof
+    - libghc-hledger-doc
+  visiblename: haskell-hledger
+  version: 1.32.3
+  origversion: 1.32.3-1
   status: outdated
-  summary: Command-line interface for the hledger accounting system
-  licenses:
-    - GPL-3.0-or-later
+  maintainers:
+    - pkg-haskell-maintainers@lists.alioth.debian.org
+    - clint@debian.org
   categories:
-    - Unspecified
+    - haskell
 - repo: fedora_44
   subrepo: release
   srcname: hledger
@@ -1264,20 +1310,6 @@
     - GPL-3.0-or-later
   categories:
     - Unspecified
-- repo: nix_stable_26_05
-  srcname: haskellPackages.hledger
-  visiblename: hledger
-  version: "1.52"
-  origversion: null
-  status: outdated
-  summary: Command-line interface for the hledger accounting system
-  maintainers:
-    - mail@maralorn.de
-    - sternenseemann@systemli.org
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - haskellPackages
 - repo: fedora_rawhide
   subrepo: development
   srcname: hledger
@@ -1320,14 +1352,6 @@
   categories:
     - finance
 - repo: gnuguix
-  srcname: hledger
-  binname: hledger
-  visiblename: hledger
-  version: 1.52.4
-  origversion: null
-  status: outdated
-  summary: Command-line interface for the hledger accounting system
-- repo: gnuguix
   srcname: ghc-hledger
   binname: ghc-hledger
   visiblename: ghc-hledger
@@ -1335,10 +1359,18 @@
   origversion: null
   status: outdated
   summary: Command-line interface for the hledger accounting system
+- repo: gnuguix
+  srcname: hledger
+  binname: hledger
+  visiblename: hledger
+  version: 1.52.4
+  origversion: null
+  status: outdated
+  summary: Command-line interface for the hledger accounting system
 - repo: hackage
   srcname: hledger
   visiblename: hledger
-  version: 2.0.1
+  version: 2.0.4
   origversion: null
   status: newest
   summary: Command-line interface for the hledger accounting system
@@ -1351,9 +1383,9 @@
 - repo: homebrew
   srcname: hledger
   visiblename: hledger
-  version: "2.0"
+  version: 2.0.4
   origversion: null
-  status: outdated
+  status: newest
   summary: Easy plain text accounting with command-line, terminal and web UIs
 - repo: homebrew
   srcname: hledger
@@ -1379,11 +1411,23 @@
     - clint@debian.org
   categories:
     - haskell
+- repo: pkgsrc_2026_2
+  srcname: finance/hledger
+  binname: hledger
+  visiblename: finance/hledger
+  version: "1.41"
+  origversion: 1.41nb3
+  status: outdated
+  summary: Command-line interface for the hledger accounting system
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - finance
 - repo: macports
   srcname: finance/hledger
   binname: hledger
   visiblename: hledger
-  version: 1.50.3
+  version: 2.0.2
   origversion: null
   status: outdated
   summary: Command-line interface for the hledger accounting system
@@ -1421,24 +1465,12 @@
   srcname: hledger
   binname: hledger
   visiblename: hledger
-  version: 1.52.4
-  origversion: 1.52.4-107
+  version: 1.52.5
+  origversion: 1.52.5-2
   status: outdated
   summary: Command-line interface for the hledger accounting system
   licenses:
     - GPL-3.0-or-later
-- repo: nix_stable_24_05
-  srcname: hledger
-  visiblename: hledger
-  version: 1.32.3
-  origversion: null
-  status: legacy
-  summary: Command-line interface for the hledger accounting system
-  maintainers:
-    - mail@maralorn.de
-    - sternenseemann@systemli.org
-  licenses:
-    - GPL-3.0-only
 - repo: nix_stable_24_05
   srcname: haskellPackages.hledger
   visiblename: hledger
@@ -1453,6 +1485,18 @@
     - GPL-3.0-only
   categories:
     - haskellPackages
+- repo: nix_stable_24_05
+  srcname: hledger
+  visiblename: hledger
+  version: 1.32.3
+  origversion: null
+  status: legacy
+  summary: Command-line interface for the hledger accounting system
+  maintainers:
+    - mail@maralorn.de
+    - sternenseemann@systemli.org
+  licenses:
+    - GPL-3.0-only
 - repo: nix_stable_24_05
   srcname: haskellPackages.hledger_1_33_1
   visiblename: hledger
@@ -1480,11 +1524,39 @@
   licenses:
     - GPL-3.0-only
 - repo: nix_stable_24_11
+  srcname: haskellPackages.hledger
+  visiblename: hledger
+  version: 1.32.3
+  origversion: null
+  status: legacy
+  summary: Command-line interface for the hledger accounting system
+  maintainers:
+    - mail@maralorn.de
+    - sternenseemann@systemli.org
+  licenses:
+    - GPL-3.0-only
+  categories:
+    - haskellPackages
+- repo: nix_stable_24_11
   srcname: haskellPackages.hledger_1_40
   visiblename: hledger
   version: "1.40"
   origversion: null
   status: outdated
+  summary: Command-line interface for the hledger accounting system
+  maintainers:
+    - mail@maralorn.de
+    - sternenseemann@systemli.org
+  licenses:
+    - GPL-3.0-only
+  categories:
+    - haskellPackages
+- repo: nix_stable_25_05
+  srcname: haskellPackages.hledger
+  visiblename: hledger
+  version: "1.40"
+  origversion: null
+  status: legacy
   summary: Command-line interface for the hledger accounting system
   maintainers:
     - mail@maralorn.de
@@ -1505,20 +1577,6 @@
     - sternenseemann@systemli.org
   licenses:
     - GPL-3.0-only
-- repo: nix_stable_25_05
-  srcname: haskellPackages.hledger
-  visiblename: hledger
-  version: "1.40"
-  origversion: null
-  status: legacy
-  summary: Command-line interface for the hledger accounting system
-  maintainers:
-    - mail@maralorn.de
-    - sternenseemann@systemli.org
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - haskellPackages
 - repo: nix_stable_25_05
   srcname: haskellPackages.hledger_1_42_1
   visiblename: hledger
@@ -1534,18 +1592,6 @@
   categories:
     - haskellPackages
 - repo: nix_stable_25_11
-  srcname: hledger
-  visiblename: hledger
-  version: 1.50.3
-  origversion: null
-  status: outdated
-  summary: Command-line interface for the hledger accounting system
-  maintainers:
-    - mail@maralorn.de
-    - sternenseemann@systemli.org
-  licenses:
-    - GPL-3.0-or-later
-- repo: nix_stable_25_11
   srcname: haskellPackages.hledger
   visiblename: hledger
   version: 1.50.3
@@ -1559,6 +1605,30 @@
     - GPL-3.0-or-later
   categories:
     - haskellPackages
+- repo: nix_stable_25_11
+  srcname: hledger
+  visiblename: hledger
+  version: 1.50.3
+  origversion: null
+  status: outdated
+  summary: Command-line interface for the hledger accounting system
+  maintainers:
+    - mail@maralorn.de
+    - sternenseemann@systemli.org
+  licenses:
+    - GPL-3.0-or-later
+- repo: pkgsrc_2026_3
+  srcname: finance/hledger
+  binname: hledger
+  visiblename: finance/hledger
+  version: "1.41"
+  origversion: 1.41nb3
+  status: outdated
+  summary: Command-line interface for the hledger accounting system
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - finance
 - repo: nix_stable_26_05
   srcname: hledger
   visiblename: hledger
@@ -1571,10 +1641,10 @@
     - sternenseemann@systemli.org
   licenses:
     - GPL-3.0-or-later
-- repo: nix_stable_26_11
+- repo: nix_stable_26_05
   srcname: haskellPackages.hledger
   visiblename: hledger
-  version: 1.52.4
+  version: "1.52"
   origversion: null
   status: outdated
   summary: Command-line interface for the hledger accounting system
@@ -1597,6 +1667,20 @@
     - sternenseemann@systemli.org
   licenses:
     - GPL-3.0-or-later
+- repo: nix_stable_26_11
+  srcname: haskellPackages.hledger
+  visiblename: hledger
+  version: 1.52.4
+  origversion: null
+  status: outdated
+  summary: Command-line interface for the hledger accounting system
+  maintainers:
+    - mail@maralorn.de
+    - sternenseemann@systemli.org
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - haskellPackages
 - repo: nix_unstable
   srcname: hledger
   visiblename: hledger
@@ -1609,23 +1693,6 @@
     - sternenseemann@systemli.org
   licenses:
     - GPL-3.0-or-later
-- repo: raspbian_testing
-  subrepo: main
-  srcname: haskell-hledger
-  binnames:
-    - hledger
-    - libghc-hledger-dev
-    - libghc-hledger-prof
-    - libghc-hledger-doc
-  visiblename: haskell-hledger
-  version: 1.52.1
-  origversion: 1.52.1-1
-  status: outdated
-  maintainers:
-    - pkg-haskell-maintainers@lists.alioth.debian.org
-    - clint@debian.org
-  categories:
-    - haskell
 - repo: nix_unstable
   srcname: haskellPackages.hledger
   visiblename: hledger
@@ -1688,7 +1755,7 @@
     - ghc-hledger-doc
   visiblename: hledger
   version: "2.0"
-  origversion: 2.0-4.1
+  origversion: 2.0-4.2
   status: outdated
   summary: Command-line interface for the hledger accounting system
   licenses:
@@ -1729,76 +1796,6 @@
     - clint@debian.org
   categories:
     - haskell
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: haskell-hledger
-  binnames:
-    - hledger
-    - libghc-hledger-dev
-    - libghc-hledger-prof
-    - libghc-hledger-doc
-  visiblename: haskell-hledger
-  version: 1.32.3
-  origversion: 1.32.3-1
-  status: outdated
-  maintainers:
-    - pkg-haskell-maintainers@lists.alioth.debian.org
-    - clint@debian.org
-  categories:
-    - haskell
-- repo: pkgsrc_2026_2
-  srcname: finance/hledger
-  binname: hledger
-  visiblename: finance/hledger
-  version: "1.41"
-  origversion: 1.41nb3
-  status: outdated
-  summary: Command-line interface for the hledger accounting system
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - finance
-- repo: pkgsrc_2026_3
-  srcname: finance/hledger
-  binname: hledger
-  visiblename: finance/hledger
-  version: "1.41"
-  origversion: 1.41nb3
-  status: outdated
-  summary: Command-line interface for the hledger accounting system
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - finance
-- repo: pkgsrc_current
-  srcname: finance/hledger
-  binname: hledger
-  visiblename: finance/hledger
-  version: "1.41"
-  origversion: 1.41nb4
-  status: outdated
-  summary: Command-line interface for the hledger accounting system
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - finance
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: haskell-hledger
-  binnames:
-    - hledger
-    - libghc-hledger-dev
-    - libghc-hledger-doc
-    - libghc-hledger-prof
-  visiblename: haskell-hledger
-  version: 1.18.1
-  origversion: 1.18.1-1
-  status: outdated
-  maintainers:
-    - pkg-haskell-maintainers@lists.alioth.debian.org
-    - clint@debian.org
-  categories:
-    - utils
 - repo: pureos_landing
   subrepo: landing/main
   srcname: haskell-hledger
@@ -1850,11 +1847,28 @@
     - clint@debian.org
   categories:
     - haskell
+- repo: raspbian_testing
+  subrepo: main
+  srcname: haskell-hledger
+  binnames:
+    - hledger
+    - libghc-hledger-dev
+    - libghc-hledger-prof
+    - libghc-hledger-doc
+  visiblename: haskell-hledger
+  version: 1.52.1
+  origversion: 1.52.1-1
+  status: outdated
+  maintainers:
+    - pkg-haskell-maintainers@lists.alioth.debian.org
+    - clint@debian.org
+  categories:
+    - haskell
 - repo: scoop
   subrepo: main
   binname: hledger
   visiblename: hledger
-  version: 2.0.1
+  version: 2.0.4
   origversion: null
   status: newest
   licenses:
@@ -1862,7 +1876,7 @@
 - repo: stackage_lts
   srcname: hledger
   visiblename: hledger
-  version: "2.0"
+  version: 2.0.2
   origversion: null
   status: outdated
   summary: Command-line interface for the hledger accounting system
@@ -1870,7 +1884,7 @@
   srcname: hledger
   binname: hledger
   visiblename: hledger
-  version: "2.0"
+  version: 2.0.3
   origversion: null
   status: outdated
   summary: Robust, friendly, fast plain text accounting software. (CLI only)
@@ -2073,7 +2087,7 @@
     - libghc-hledger-doc
   visiblename: haskell-hledger
   version: "2.0"
-  origversion: 2.0-1
+  origversion: 2.0-1build1
   status: outdated
   maintainers:
     - pkg-haskell-maintainers@lists.alioth.debian.org
@@ -2084,8 +2098,8 @@
   srcname: hledger-bin
   binname: hledger-bin
   visiblename: hledger-bin
-  version: "2.0"
-  origversion: 2.0-1
+  version: 2.0.2
+  origversion: 2.0.2-1
   status: outdated
   summary: Command-line interface for the hledger accounting system
   maintainers:
@@ -2096,8 +2110,8 @@
   srcname: hledger-bin
   binname: hledger-ui-bin
   visiblename: hledger-ui-bin
-  version: "2.0"
-  origversion: 2.0-1
+  version: 2.0.2
+  origversion: 2.0.2-1
   status: outdated
   summary: Curses-style terminal interface for the hledger accounting system
   maintainers:
@@ -2108,8 +2122,8 @@
   srcname: hledger-bin
   binname: hledger-web-bin
   visiblename: hledger-web-bin
-  version: "2.0"
-  origversion: 2.0-1
+  version: 2.0.2
+  origversion: 2.0.2-1
   status: outdated
   summary: Web-based user interface for the hledger accounting system
   maintainers:
@@ -2167,17 +2181,3 @@
     - orphan@voidlinux.org
   licenses:
     - GPL-3.0-or-later
-- repo: nix_stable_24_11
-  srcname: haskellPackages.hledger
-  visiblename: hledger
-  version: 1.32.3
-  origversion: null
-  status: legacy
-  summary: Command-line interface for the hledger accounting system
-  maintainers:
-    - mail@maralorn.de
-    - sternenseemann@systemli.org
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - haskellPackages
